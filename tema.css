@@ -729,29 +729,87 @@ body.offline .kt .bumi-kanvas{opacity:.5}
 .kanvas-2.p2 .p2-judul{font-family:var(--f-judul,"Abril Fatface"),serif;font-weight:var(--w-judul,400);font-synthesis:none}
 
 
-/* ===== v5 Idul Fitri: Bootstrap 5.3.3 HUD Layer, Mirrored 4-Corner Cards, 4 Ikon 3D Baru & 4 Ketupat 3D ===== */
+
+
+/* ===== v6 Idul Fitri: Bootstrap 5.3.3 Multi-Layer HUD, Two-Tier Cards, 4 Ikon 3D & 4 Ketupat 3D ===== */
 body{background:#000 !important;color:#e8f6ff !important}
-.kanvas h1,.kanvas h3,.kanvas p{margin:0}
+.kanvas.v5-bs{border-color:var(--g) !important;box-shadow:inset 0 0 22px var(--g),0 0 28px rgba(0,0,0,.9) !important}
+.kanvas.v5-bs h1,.kanvas.v5-bs h3,.kanvas.v5-bs p{margin:0}
 
-/* Posisi & Tinggi Panel Halaman 1 */
-.pn-judul{top:29.9%;height:13.7%}
-.kisi{top:44.2%;height:16.4%;display:block}
-.kisi > .row{--bs-gutter-x:1.8cqw;--bs-gutter-y:.8cqw}
-.kisi > .row > .col-6{height:calc(50% - .4cqw) !important}
-.pn-ayat{top:61.2%;height:14.7%}
-.pn-hadis{top:76.5%;height:9.0%}
-.pn-footer{top:86.1%;height:7.3%}
+/* Tinggi Foto & Posisi Layer Bootstrap 5.3.3 */
+.kanvas.v5-bs .foto{top:5.1%;height:22.4%}
+.kanvas.v5-bs .judul{font-size:6cqw;line-height:1.05}
+.kanvas.v5-bs .subjudul{font-size:2.55cqw}
 
-/* Kartu Mirrored 4-Corner Pillar (Kiri: Ikon di Kiri | Kanan: Ikon di Kanan) */
-.kt .bk-isi{gap:1cqw !important;padding:.65cqw 1.2cqw !important}
-.kt-kiri .kt-isi{flex:1;min-width:0;border-left:1.5px solid var(--g);padding-left:1.2cqw;text-align:left}
-.kt-kanan .kt-isi{flex:1;min-width:0;border-left:none;border-right:1.5px solid var(--g);padding-left:0;padding-right:1.2cqw;text-align:right}
-.kt-isi h3{font:700 2.1cqw/1.15 Consolas,"Courier New",monospace;color:var(--a);letter-spacing:.02em;white-space:nowrap;padding-bottom:.25cqw !important;margin-bottom:.3cqw !important}
-.kt-isi p{font:400 1.75cqw/1.24 var(--fb,"Segoe UI"),"Segoe UI",Roboto,Arial,sans-serif;color:#e8f6ff}
-.kt-isi i{font:700 2.6cqw/1.05 Consolas,"Courier New",monospace;font-style:normal;color:var(--emas);text-shadow:0 0 8px rgba(255,201,77,.65);display:block}
-.ik{width:11.4cqw;height:11.4cqw}
+/* Komponen Kartu HUD Bootstrap 5.3.3 (Layer Glass + Border Ganda Neon & Emas) */
+.hud-card{
+  position:absolute;left:3%;right:3%;z-index:2;
+  background:linear-gradient(155deg,rgba(255,255,255,.07) 0%,rgba(255,255,255,.01) 45%,rgba(0,0,0,.35) 100%),var(--bg) !important;
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  border:1.5px solid var(--a) !important;
+  box-shadow:inset 0 0 0 1px rgba(255,201,77,.32),inset 0 0 14px var(--g),0 4px 14px rgba(0,0,0,.6) !important;
+  color:#e8f6ff !important;
+}
+.hud-card.hud-gold{
+  border-color:var(--emas) !important;
+  box-shadow:inset 0 0 0 1px var(--g),inset 0 0 14px rgba(255,201,77,.25),0 4px 14px rgba(0,0,0,.6) !important;
+}
 
-/* Animasi 4 Ikon 3D Baru */
+/* Koordinat Tiap Layer Panel */
+.pn-judul{top:28.0%;height:13.2%}
+.pn-judul .card-body{gap:.5cqw;padding:.8cqw 2.6cqw !important}
+
+.kisi{position:absolute;left:3%;right:3%;top:41.8%;height:20.6%;z-index:2}
+.kisi > .row{--bs-gutter-x:1.6cqw;--bs-gutter-y:.8cqw}
+.kisi > .row > .col-6{height:calc(50% - .4cqw)}
+.kisi .hud-card{position:static;left:auto;right:auto}
+
+.pn-ayat{top:63.0%;height:14.2%}
+.pn-ayat .card-body{padding:.8cqw 8.4cqw !important;gap:.35cqw;overflow:hidden}
+
+.pn-hadis{top:77.8%;height:8.8%}
+.pn-hadis .card-body{padding:.6cqw 7.4cqw !important;gap:.35cqw;overflow:hidden}
+
+.pn-footer{top:87.2%;height:7.2%}
+.pn-footer .card-body{padding:.5cqw 2.4cqw !important;gap:.15cqw}
+
+/* Header & Body 4 Kartu Bootstrap 5.3.3 */
+.kt .card-header{
+  height:4.1cqw;min-height:0;
+  background:linear-gradient(90deg,rgba(255,255,255,.07),rgba(255,201,77,.08),rgba(255,255,255,.04)) !important;
+  border-bottom:1px solid var(--g) !important;
+}
+.kt .card-header h3{
+  font:700 1.85cqw/1 Consolas,"Courier New",monospace;
+  color:var(--a);letter-spacing:.02em;white-space:nowrap;
+}
+.kt.h-hijau .card-header h3{color:#39ff88}
+.hud-dot{width:1.3cqw;height:1.3cqw;border-radius:50%;background:var(--a);box-shadow:0 0 6px var(--a);flex:none}
+.hud-dot.dot-hijau{background:#39ff88;box-shadow:0 0 6px #39ff88}
+.hud-dot.dot-emas{background:var(--emas);box-shadow:0 0 6px var(--emas)}
+.hud-tag{
+  font:700 1.55cqw/1 Consolas,"Courier New",monospace;
+  color:var(--emas);padding:.25cqw .8cqw;
+  border:1px solid rgba(255,201,77,.5);border-radius:1cqw;background:rgba(2,8,22,.65);
+}
+
+.kt .card-body{gap:1.2cqw;padding:.6cqw 1cqw !important;min-height:0}
+.ik-chamber{
+  flex:none;width:11.6cqw;height:11.6cqw;position:relative;
+  background:radial-gradient(circle at 50% 45%,rgba(63,240,255,.18) 0%,rgba(2,10,28,.85) 75%) !important;
+  border-color:var(--g) !important;
+  box-shadow:inset 0 0 8px var(--g),0 2px 6px rgba(0,0,0,.5);
+}
+.ik{width:10.6cqw;height:10.6cqw;overflow:visible}
+.kt-isi{flex:1;min-width:0;overflow:hidden}
+.kt-isi p{font:400 1.72cqw/1.24 var(--fb,"Segoe UI"),"Segoe UI",Roboto,Arial,sans-serif;color:#e8f6ff}
+.kt-isi b{color:var(--emas);font-weight:700}
+.kt.h-hijau .kt-isi b{color:#39ff88}
+.kt.h-cyan .kt-isi b{color:#7de9ff}
+.kt-isi small{display:block;margin-top:.2cqw;font:600 1.45cqw/1 Consolas,monospace;color:#9fdcea;letter-spacing:.05em}
+.kt-isi i{display:block;font:700 2.45cqw/1.05 Consolas,"Courier New",monospace;font-style:normal;color:var(--emas);text-shadow:0 0 8px rgba(255,201,77,.65)}
+
+/* Animasi 4 Ikon 3D */
 .satelit{transform-box:fill-box;transform-origin:32px 29px;animation:orbitSat 5s linear infinite}
 .satelit.s2{animation-delay:-2.5s;animation-direction:reverse}
 @keyframes orbitSat{0%,100%{opacity:.95;transform:scale(1)}50%{opacity:.35;transform:scale(.6)}}
@@ -762,20 +820,18 @@ body{background:#000 !important;color:#e8f6ff !important}
 .pin-apung{transform-box:fill-box;transform-origin:center;animation:melayangPin 2.4s ease-in-out infinite}
 @keyframes melayangPin{0%,100%{transform:translateY(0)}50%{transform:translateY(-2.4px)}}
 
-/* 4 Ikon 3D Belah Ketupat (Pengganti Lentera Ramadhan) */
+/* 4 Ikon 3D Belah Ketupat (Bervolume 3D Penuh & Tidak Terpotong Layar) */
 .ketupat{
-  position:absolute;top:-1.2cqw;width:5.8cqw;height:10.2cqw;z-index:4;
+  position:absolute;top:.9cqw;width:6.8cqw;height:9.5cqw;z-index:4;
   transform-origin:50% 0%;
-  filter:drop-shadow(0 0 5px rgba(255,215,90,.85)) drop-shadow(0 2px 3px rgba(0,0,0,.65));
+  filter:drop-shadow(0 0 5px rgba(255,220,100,.85)) drop-shadow(0 3px 4px rgba(0,0,0,.75));
   animation:ayunKetupat 3.4s ease-in-out infinite;
 }
-.kt-kiri1{left:-1.1cqw}
-.kt-kanan1{right:-1.1cqw;animation-delay:.85s}
-.kt-kiri2{left:-1.1cqw;top:-1.6cqw;width:5.2cqw;height:9.1cqw;animation-delay:1.7s}
-.kt-kanan2{right:-1.1cqw;top:-1.6cqw;width:5.2cqw;height:9.1cqw;animation-delay:2.55s}
-@keyframes ayunKetupat{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+.kt-kiri1{left:.9cqw}
+.kt-kanan1{right:.9cqw;animation-delay:.85s}
+.kt-kiri2{left:.9cqw;top:.3cqw;width:5.6cqw;height:7.8cqw;animation-delay:1.7s}
+.kt-kanan2{right:.9cqw;top:.3cqw;width:5.6cqw;height:7.8cqw;animation-delay:2.55s}
+@keyframes ayunKetupat{0%,100%{transform:rotate(-3.5deg)}50%{transform:rotate(3.5deg)}}
 
-.pn-ayat .bk-isi{padding:1.1cqw 6.8cqw}
-.pn-hadis .bk-isi{padding:.8cqw 6.4cqw}
 body.offline .ketupat,body.offline .scan-peris,body.offline .pin-apung,body.offline .satelit{animation-play-state:paused}
 @media (prefers-reduced-motion:reduce){.ketupat,.scan-peris,.pin-apung,.satelit{animation:none!important}}
