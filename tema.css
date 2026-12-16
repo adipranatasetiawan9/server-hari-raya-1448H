@@ -731,107 +731,222 @@ body.offline .kt .bumi-kanvas{opacity:.5}
 
 
 
-/* ===== v6 Idul Fitri: Bootstrap 5.3.3 Multi-Layer HUD, Two-Tier Cards, 4 Ikon 3D & 4 Ketupat 3D ===== */
-body{background:#000 !important;color:#e8f6ff !important}
-.kanvas.v5-bs{border-color:var(--g) !important;box-shadow:inset 0 0 22px var(--g),0 0 28px rgba(0,0,0,.9) !important}
-.kanvas.v5-bs h1,.kanvas.v5-bs h3,.kanvas.v5-bs p{margin:0}
 
-/* Tinggi Foto & Posisi Layer Bootstrap 5.3.3 */
-.kanvas.v5-bs .foto{top:5.1%;height:22.4%}
-.kanvas.v5-bs .judul{font-size:6cqw;line-height:1.05}
-.kanvas.v5-bs .subjudul{font-size:2.55cqw}
 
-/* Komponen Kartu HUD Bootstrap 5.3.3 (Layer Glass + Border Ganda Neon & Emas) */
+
+
+
+
+
+
+/* ===== v9 Idul Fitri: Bootstrap 5.3.3 Flex-Grid Locked (Zero Border Overflow + 4 Ikon 3D + 4 Ketupat 3D) ===== */
+html,body{width:100% !important;max-width:100vw !important;height:100dvh !important;max-height:100dvh !important;overflow:hidden !important;background:#000 !important;color:#e8f6ff !important}
+.pager{height:100dvh !important;max-height:100dvh !important}
+.halaman{
+  width:100vw !important;max-width:100vw !important;
+  height:100dvh !important;max-height:100dvh !important;
+  padding:6px 0 42px 0 !important;margin:0 !important;
+  display:flex !important;align-items:center !important;justify-content:center !important;
+  box-sizing:border-box !important;
+}
+
+.kanvas.v9-bs{
+  position:relative !important;
+  height:100% !important;
+  max-height:calc(100dvh - 48px) !important;
+  width:auto !important;
+  max-width:96vw !important;
+  aspect-ratio:9 / 19.5 !important;
+  margin:0 auto !important;
+  padding:2.2% 3.0% !important;
+  display:flex !important;
+  flex-direction:column !important;
+  justify-content:space-between !important;
+  gap:0.85% !important;
+  overflow:hidden !important;
+  box-sizing:border-box !important;
+  border-color:var(--g) !important;
+  box-shadow:inset 0 0 22px var(--g),0 0 28px rgba(0,0,0,.95) !important;
+}
+.kanvas.v9-bs *,.kanvas.v9-bs *::before,.kanvas.v9-bs *::after{box-sizing:border-box !important}
+.kanvas.v9-bs h1,.kanvas.v9-bs h3,.kanvas.v9-bs p{margin:0}
+
+/* Semua 7 Layer Sejajar Satu Garis Grid Kiri & Kanan (100% Lebar Dalam Kanvas) */
+.kanvas.v9-bs .appbar,
+.kanvas.v9-bs .foto,
+.kanvas.v9-bs .pn-judul,
+.kanvas.v9-bs .kisi,
+.kanvas.v9-bs .pn-ayat,
+.kanvas.v9-bs .pn-hadis,
+.kanvas.v9-bs .pn-footer{
+  position:relative !important;
+  left:auto !important;right:auto !important;top:auto !important;bottom:auto !important;
+  width:100% !important;
+  margin:0 !important;
+  z-index:2;
+}
+
+.kanvas.v9-bs .appbar{flex:0 0 3.5%;padding:0 !important}
+.kanvas.v9-bs .app-kiri b{font-size:2.7cqw;white-space:nowrap}
+.kanvas.v9-bs .live,.kanvas.v9-bs .jam{font-size:2.0cqw;padding:.38cqw 1.4cqw;white-space:nowrap}
+
+.kanvas.v9-bs .foto{flex:0 0 19.2%;border-color:var(--g) !important}
+.kanvas.v9-bs .salam{left:auto !important;right:4.2% !important;top:17% !important;align-items:flex-end !important;text-align:right}
+.kanvas.v9-bs .judul{font-size:5.35cqw;line-height:1.02}
+.kanvas.v9-bs .subjudul{font-size:2.32cqw}
+
+/* Komponen Kartu HUD Bootstrap 5.3.3 */
 .hud-card{
-  position:absolute;left:3%;right:3%;z-index:2;
-  background:linear-gradient(155deg,rgba(255,255,255,.07) 0%,rgba(255,255,255,.01) 45%,rgba(0,0,0,.35) 100%),var(--bg) !important;
+  background:linear-gradient(155deg,rgba(255,255,255,.07) 0%,rgba(255,255,255,.01) 45%,rgba(0,0,0,.38) 100%),var(--bg) !important;
   -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
   border:1.5px solid var(--a) !important;
-  box-shadow:inset 0 0 0 1px rgba(255,201,77,.32),inset 0 0 14px var(--g),0 4px 14px rgba(0,0,0,.6) !important;
+  box-shadow:inset 0 0 0 1px rgba(255,201,77,.32),inset 0 0 14px var(--g),0 4px 12px rgba(0,0,0,.55) !important;
   color:#e8f6ff !important;
 }
 .hud-card.hud-gold{
   border-color:var(--emas) !important;
-  box-shadow:inset 0 0 0 1px var(--g),inset 0 0 14px rgba(255,201,77,.25),0 4px 14px rgba(0,0,0,.6) !important;
+  box-shadow:inset 0 0 0 1px var(--g),inset 0 0 14px rgba(255,201,77,.25),0 4px 12px rgba(0,0,0,.55) !important;
 }
 
-/* Koordinat Tiap Layer Panel */
-.pn-judul{top:28.0%;height:13.2%}
-.pn-judul .card-body{gap:.5cqw;padding:.8cqw 2.6cqw !important}
+.kanvas.v9-bs .pn-judul{flex:0 0 11.2%}
+.kanvas.v9-bs .pn-judul .card-body{gap:.32cqw;padding:.5cqw 2.2cqw !important}
 
-.kisi{position:absolute;left:3%;right:3%;top:41.8%;height:20.6%;z-index:2}
-.kisi > .row{--bs-gutter-x:1.6cqw;--bs-gutter-y:.8cqw}
-.kisi > .row > .col-6{height:calc(50% - .4cqw)}
-.kisi .hud-card{position:static;left:auto;right:auto}
-
-.pn-ayat{top:63.0%;height:14.2%}
-.pn-ayat .card-body{padding:.8cqw 8.4cqw !important;gap:.35cqw;overflow:hidden}
-
-.pn-hadis{top:77.8%;height:8.8%}
-.pn-hadis .card-body{padding:.6cqw 7.4cqw !important;gap:.35cqw;overflow:hidden}
-
-.pn-footer{top:87.2%;height:7.2%}
-.pn-footer .card-body{padding:.5cqw 2.4cqw !important;gap:.15cqw}
+/* Grid 4 Kartu 2x2 Sejajar Grid Tanpa Overflow */
+.kanvas.v9-bs .kisi{
+  display:block !important;
+  grid-template-columns:none !important;
+  grid-template-rows:none !important;
+  overflow:visible !important;
+  flex:0 0 27.6%;
+}
+.kanvas.v9-bs .kisi > .row{
+  display:flex !important;
+  flex-wrap:wrap !important;
+  justify-content:space-between !important;
+  align-content:space-between !important;
+  width:100% !important;
+  height:100% !important;
+  margin:0 !important;
+  --bs-gutter-x:0 !important;
+  --bs-gutter-y:0 !important;
+}
+.kanvas.v9-bs .kisi > .row > .col-6{
+  flex:0 0 auto !important;
+  width:49.0% !important;
+  max-width:49.0% !important;
+  height:48.4% !important;
+  max-height:48.4% !important;
+  padding:0 !important;
+  margin:0 !important;
+}
+.kanvas.v9-bs .kisi .hud-card.kt{
+  position:static !important;
+  display:flex !important;
+  flex-direction:column !important;
+  width:100% !important;
+  height:100% !important;
+  min-height:0 !important;
+  max-height:100% !important;
+  margin:0 !important;
+}
 
 /* Header & Body 4 Kartu Bootstrap 5.3.3 */
-.kt .card-header{
-  height:4.1cqw;min-height:0;
-  background:linear-gradient(90deg,rgba(255,255,255,.07),rgba(255,201,77,.08),rgba(255,255,255,.04)) !important;
+.kanvas.v9-bs .kt .card-header{
+  flex:none;height:4.0cqw;min-height:0;padding:0 1.1cqw !important;
+  background:linear-gradient(90deg,rgba(255,255,255,.08),rgba(255,201,77,.09),rgba(255,255,255,.04)) !important;
   border-bottom:1px solid var(--g) !important;
 }
-.kt .card-header h3{
-  font:700 1.85cqw/1 Consolas,"Courier New",monospace;
-  color:var(--a);letter-spacing:.02em;white-space:nowrap;
+.kanvas.v9-bs .kt .card-header h3{
+  font:700 1.42cqw/1 Consolas,"Courier New",monospace;
+  color:var(--a);letter-spacing:-.01em;white-space:nowrap;
 }
-.kt.h-hijau .card-header h3{color:#39ff88}
-.hud-dot{width:1.3cqw;height:1.3cqw;border-radius:50%;background:var(--a);box-shadow:0 0 6px var(--a);flex:none}
+.kanvas.v9-bs .kt.h-hijau .card-header h3{color:#39ff88}
+.hud-dot{width:1.1cqw;height:1.1cqw;border-radius:50%;background:var(--a);box-shadow:0 0 6px var(--a);flex:none}
 .hud-dot.dot-hijau{background:#39ff88;box-shadow:0 0 6px #39ff88}
 .hud-dot.dot-emas{background:var(--emas);box-shadow:0 0 6px var(--emas)}
 .hud-tag{
-  font:700 1.55cqw/1 Consolas,"Courier New",monospace;
-  color:var(--emas);padding:.25cqw .8cqw;
-  border:1px solid rgba(255,201,77,.5);border-radius:1cqw;background:rgba(2,8,22,.65);
+  font:700 1.35cqw/1 Consolas,"Courier New",monospace;
+  color:var(--emas);padding:.18cqw .6cqw;
+  border:1px solid rgba(255,201,77,.55);border-radius:.85cqw;background:rgba(2,8,22,.7);
 }
 
-.kt .card-body{gap:1.2cqw;padding:.6cqw 1cqw !important;min-height:0}
-.ik-chamber{
-  flex:none;width:11.6cqw;height:11.6cqw;position:relative;
-  background:radial-gradient(circle at 50% 45%,rgba(63,240,255,.18) 0%,rgba(2,10,28,.85) 75%) !important;
-  border-color:var(--g) !important;
-  box-shadow:inset 0 0 8px var(--g),0 2px 6px rgba(0,0,0,.5);
+.kanvas.v9-bs .kt .card-body{
+  flex:1 1 auto;min-height:0;
+  gap:1.15cqw;padding:.65cqw .95cqw !important;
+  overflow:hidden;
 }
-.ik{width:10.6cqw;height:10.6cqw;overflow:visible}
+.ik-chamber{
+  flex:none;width:15.2cqw;height:15.2cqw;position:relative;
+  background:radial-gradient(circle at 50% 45%,rgba(63,240,255,.24) 0%,rgba(2,10,28,.92) 78%) !important;
+  border-color:var(--g) !important;
+  box-shadow:inset 0 0 10px var(--g),0 2px 6px rgba(0,0,0,.55);
+}
+.ik{width:14.4cqw;height:14.4cqw;display:block;position:relative}
+.ik-bumi4 .ik-orbit-belakang{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.ik-bumi4 .bumi-kanvas{width:76%;height:76%;margin:8% auto 0;display:block;border-radius:50%;position:relative;z-index:2}
+.ik-bumi4 .ik-orbit-depan{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}
+
 .kt-isi{flex:1;min-width:0;overflow:hidden}
-.kt-isi p{font:400 1.72cqw/1.24 var(--fb,"Segoe UI"),"Segoe UI",Roboto,Arial,sans-serif;color:#e8f6ff}
+.kt-isi p{
+  font:400 1.84cqw/1.22 var(--fb,"Segoe UI"),"Segoe UI",Roboto,Arial,sans-serif;
+  color:#e8f6ff;word-break:normal;overflow-wrap:break-word;
+}
 .kt-isi b{color:var(--emas);font-weight:700}
 .kt.h-hijau .kt-isi b{color:#39ff88}
 .kt.h-cyan .kt-isi b{color:#7de9ff}
-.kt-isi small{display:block;margin-top:.2cqw;font:600 1.45cqw/1 Consolas,monospace;color:#9fdcea;letter-spacing:.05em}
-.kt-isi i{display:block;font:700 2.45cqw/1.05 Consolas,"Courier New",monospace;font-style:normal;color:var(--emas);text-shadow:0 0 8px rgba(255,201,77,.65)}
+.kt-isi small{display:block;margin-top:.2cqw;font:600 1.42cqw/1 Consolas,monospace;color:#9fdcea;letter-spacing:.05em}
+.kt-isi i{display:block;font:700 2.48cqw/1.05 Consolas,"Courier New",monospace;font-style:normal;color:var(--emas);text-shadow:0 0 8px rgba(255,201,77,.65)}
 
-/* Animasi 4 Ikon 3D */
-.satelit{transform-box:fill-box;transform-origin:32px 29px;animation:orbitSat 5s linear infinite}
-.satelit.s2{animation-delay:-2.5s;animation-direction:reverse}
-@keyframes orbitSat{0%,100%{opacity:.95;transform:scale(1)}50%{opacity:.35;transform:scale(.6)}}
+/* Panel Ayat & Hadis + 4 Ketupat 3D di Dalam Border */
+.kanvas.v9-bs .pn-ayat{flex:0 0 14.0%}
+.kanvas.v9-bs .pn-ayat .card-body{padding:.5cqw 10.8cqw !important;gap:.22cqw;overflow:hidden}
 
-.scan-peris{animation:sapuPeris 2.2s ease-in-out infinite}
-@keyframes sapuPeris{0%,100%{transform:translateY(0);opacity:.2}50%{transform:translateY(28px);opacity:.95}}
+.kanvas.v9-bs .pn-hadis{flex:0 0 10.2%}
+.kanvas.v9-bs .pn-hadis .card-body{padding:.42cqw 10.0cqw !important;gap:.18cqw;overflow:hidden}
 
-.pin-apung{transform-box:fill-box;transform-origin:center;animation:melayangPin 2.4s ease-in-out infinite}
-@keyframes melayangPin{0%,100%{transform:translateY(0)}50%{transform:translateY(-2.4px)}}
-
-/* 4 Ikon 3D Belah Ketupat (Bervolume 3D Penuh & Tidak Terpotong Layar) */
-.ketupat{
-  position:absolute;top:.9cqw;width:6.8cqw;height:9.5cqw;z-index:4;
-  transform-origin:50% 0%;
-  filter:drop-shadow(0 0 5px rgba(255,220,100,.85)) drop-shadow(0 3px 4px rgba(0,0,0,.75));
-  animation:ayunKetupat 3.4s ease-in-out infinite;
+.ketupat-kanvas{
+  position:absolute;top:50%;transform:translateY(-50%);
+  width:9.4cqw;height:12.4cqw;z-index:6;pointer-events:none;
+  filter:drop-shadow(0 0 7px rgba(255,220,100,.85)) drop-shadow(0 3px 4px rgba(0,0,0,.85));
 }
-.kt-kiri1{left:.9cqw}
-.kt-kanan1{right:.9cqw;animation-delay:.85s}
-.kt-kiri2{left:.9cqw;top:.3cqw;width:5.6cqw;height:7.8cqw;animation-delay:1.7s}
-.kt-kanan2{right:.9cqw;top:.3cqw;width:5.6cqw;height:7.8cqw;animation-delay:2.55s}
-@keyframes ayunKetupat{0%,100%{transform:rotate(-3.5deg)}50%{transform:rotate(3.5deg)}}
+.kt-kiri1{left:.65cqw}
+.kt-kanan1{right:.65cqw}
+.kt-kiri2{left:.65cqw;width:8.0cqw;height:10.5cqw}
+.kt-kanan2{right:.65cqw;width:8.0cqw;height:10.5cqw}
 
-body.offline .ketupat,body.offline .scan-peris,body.offline .pin-apung,body.offline .satelit{animation-play-state:paused}
-@media (prefers-reduced-motion:reduce){.ketupat,.scan-peris,.pin-apung,.satelit{animation:none!important}}
+/* Panel Footer (Semua 4 Baris Identitas & Email Terkunci Utuh di Dalam Grid & Border) */
+.kanvas.v9-bs .pn-footer{flex:0 0 9.0%}
+.kanvas.v9-bs .pn-footer .card-body{
+  padding:.35cqw 2.2cqw !important;
+  gap:.18cqw;
+  display:flex !important;
+  flex-direction:column !important;
+  align-items:center !important;
+  justify-content:center !important;
+}
+.kanvas.v9-bs .f-nama{position:static !important;margin:0 !important;font-size:2.55cqw;line-height:1.1}
+.kanvas.v9-bs .f-prodi{position:static !important;margin:0 !important;font-size:1.72cqw;line-height:1.1}
+.kanvas.v9-bs .f-kampus{position:static !important;margin:0 !important;font-size:1.68cqw;line-height:1.1}
+.kanvas.v9-bs .f-email{position:static !important;margin:0 !important;font-size:1.62cqw;line-height:1.1}
+
+/* ===== v10 Idul Fitri: layar penuh 9:16, panel tidak boleh melebihi tinggi layar, tulisan kembali besar ===== */
+html body .pager #h1.halaman{padding:4px 0 calc(min(100vw,calc(100dvh * 9 / 16)) * .092 + 6px) !important}
+html body .kanvas.v9-bs{aspect-ratio:9 / 16 !important;height:100% !important;max-height:none !important;width:auto !important;max-width:100% !important;padding:1.1% 2.2% !important;gap:.5% !important}
+.kanvas.v9-bs > *{min-height:0 !important;flex-shrink:0 !important}
+.kanvas.v9-bs > .appbar{flex:0 0 3.8% !important}
+.kanvas.v9-bs > .foto{flex:0 0 20.5% !important}
+.kanvas.v9-bs > .pn-judul{flex:0 0 12.4% !important}
+.kanvas.v9-bs > .kisi{flex:0 0 25% !important}
+.kanvas.v9-bs > .pn-ayat{flex:0 0 15.2% !important}
+.kanvas.v9-bs > .pn-hadis{flex:0 0 9.4% !important}
+.kanvas.v9-bs > .pn-footer{flex:0 0 8.2% !important}
+.kanvas.v9-bs .kt .card-header{min-height:4cqw !important}
+.kanvas.v9-bs .kt .card-header h3{font-size:2.1cqw !important}
+.kanvas.v9-bs .kt .hud-tag{font-size:1.6cqw !important}
+.kanvas.v9-bs .kt .kt-isi p{font-size:1.95cqw !important;line-height:1.25 !important}
+.kanvas.v9-bs .pn-ayat .at{font-size:1.95cqw !important}
+.kanvas.v9-bs .pn-hadis .ht{font-size:2.35cqw !important}
+.kanvas.v9-bs .pn-footer .f-nama{font-size:2.9cqw !important}
+.kanvas.v9-bs .pn-footer .f-prodi{font-size:1.95cqw !important}
+.kanvas.v9-bs .pn-footer .f-kampus{font-size:1.9cqw !important}
+.kanvas.v9-bs .pn-footer .f-email{font-size:1.8cqw !important}

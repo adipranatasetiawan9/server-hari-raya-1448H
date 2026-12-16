@@ -186,7 +186,7 @@ window.__DARAT="-168,66;-163,69;-156,71;-141,70;-128,70;-115,68;-108,68;-96,68;-
       var diam = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
       if (diam || !kec) return;
       setInterval(function () {
-        if (document.hidden || (document.body && document.body.classList.contains("offline"))) return;
+        if (document.hidden || window.__h1Tampak === false || (document.body && document.body.classList.contains("offline"))) return;
         bujur -= kec; if (bujur < -180) bujur += 360;
         bingkai(cv, S, bujur);
       }, 80);

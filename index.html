@@ -7,30 +7,30 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Allura&family=League+Spartan:wght@700&family=Inter:wght@700&display=swap">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-<link rel="stylesheet" href="tema.css?v=16">
+<link rel="stylesheet" href="tema.css?v=21">
 </head>
 <body class="bg-black text-light m-0 overflow-hidden">
   <div class="pager" id="pager">
 
     <!-- ===== HALAMAN 1 ===== -->
     <section class="halaman" id="h1">
-      <div class="kanvas v2 v5-bs border border-2 rounded-4 shadow-lg">
+      <div class="kanvas v2 v9-bs border border-2 rounded-4 shadow-lg">
         <canvas class="jaringan" id="jaringan"></canvas>
 
         <!-- Layer 1: Appbar Bootstrap 5.3.3 -->
-        <div class="appbar d-flex align-items-center justify-content-between px-1">
+        <div class="appbar d-flex align-items-center justify-content-between">
           <div class="app-kiri d-flex align-items-center">
             <svg class="app-logo" viewBox="0 0 360 360" aria-hidden="true"><defs><mask id="bulan-app"><rect width="360" height="360" fill="#fff"/><circle cx="235" cy="150" r="130" fill="#000"/></mask></defs><circle cx="170" cy="190" r="140" fill="currentColor" mask="url(#bulan-app)"/></svg>
-            <b>IDUL FITRI 1448H</b>
+            <b class="text-nowrap">IDUL FITRI 1448H</b>
           </div>
           <div class="app-kanan d-flex align-items-center">
-            <span class="live rounded-pill border" id="live"><i class="live-titik"></i><b id="live-teks">MEMERIKSA</b></span>
-            <span class="jam rounded-pill border" id="jam">--.--.--</span>
+            <span class="live rounded-pill border text-nowrap" id="live"><i class="live-titik"></i><b id="live-teks">MEMERIKSA</b></span>
+            <span class="jam rounded-pill border text-nowrap" id="jam">--.--.--</span>
           </div>
         </div>
 
         <!-- Layer 2: Pita Foto Monumen & Langit Malam -->
-        <div class="foto">
+        <div class="foto border border-1 rounded-3 overflow-hidden">
           <svg class="bintang" viewBox="0 0 230 100" preserveAspectRatio="none" aria-hidden="true"><g transform="translate(138.2 29.7) scale(1.43)"><path class="spk d1" d="M0 -3C.4 -.8 .8 -.4 3 0C.8 .4 .4 .8 0 3C-.4 .8 -.8 .4 -3 0C-.8 -.4 -.4 -.8 0 -3Z"/></g><g transform="translate(86.9 43.5) scale(1.11)"><path class="spk d2" d="M0 -3C.4 -.8 .8 -.4 3 0C.8 .4 .4 .8 0 3C-.4 .8 -.8 .4 -3 0C-.8 -.4 -.4 -.8 0 -3Z"/></g><g transform="translate(108.9 5) scale(1.15)"><path class="spk d3" d="M0 -3C.4 -.8 .8 -.4 3 0C.8 .4 .4 .8 0 3C-.4 .8 -.8 .4 -3 0C-.8 -.4 -.4 -.8 0 -3Z"/></g><g transform="translate(139.7 58.0) scale(0.84)"><path class="spk d4" d="M0 -3C.4 -.8 .8 -.4 3 0C.8 .4 .4 .8 0 3C-.4 .8 -.8 .4 -3 0C-.8 -.4 -.4 -.8 0 -3Z"/></g><g transform="translate(24.3 31.3) scale(1.21)"><path class="spk d1" d="M0 -3C.4 -.8 .8 -.4 3 0C.8 .4 .4 .8 0 3C-.4 .8 -.8 .4 -3 0C-.8 -.4 -.4 -.8 0 -3Z"/></g><g transform="translate(134.0 17.4) scale(1.47)"><path class="spk d2" d="M0 -3C.4 -.8 .8 -.4 3 0C.8 .4 .4 .8 0 3C-.4 .8 -.8 .4 -3 0C-.8 -.4 -.4 -.8 0 -3Z"/></g><g transform="translate(100.1 49.2) scale(0.7)"><path class="spk d3" d="M0 -3C.4 -.8 .8 -.4 3 0C.8 .4 .4 .8 0 3C-.4 .8 -.8 .4 -3 0C-.8 -.4 -.4 -.8 0 -3Z"/></g><g transform="translate(81.2 10.0) scale(0.61)"><path class="spk d4" d="M0 -3C.4 -.8 .8 -.4 3 0C.8 .4 .4 .8 0 3C-.4 .8 -.8 .4 -3 0C-.8 -.4 -.4 -.8 0 -3Z"/></g><g transform="translate(169.3 36.5) scale(0.58)"><path class="spk d1" d="M0 -3C.4 -.8 .8 -.4 3 0C.8 .4 .4 .8 0 3C-.4 .8 -.8 .4 -3 0C-.8 -.4 -.4 -.8 0 -3Z"/></g><g transform="translate(35.6 48.8) scale(1.35)"><path class="spk d2" d="M0 -3C.4 -.8 .8 -.4 3 0C.8 .4 .4 .8 0 3C-.4 .8 -.8 .4 -3 0C-.8 -.4 -.4 -.8 0 -3Z"/></g><g transform="translate(123.7 16.1) scale(1.02)"><path class="spk d3" d="M0 -3C.4 -.8 .8 -.4 3 0C.8 .4 .4 .8 0 3C-.4 .8 -.8 .4 -3 0C-.8 -.4 -.4 -.8 0 -3Z"/></g><g transform="translate(119.6 48.8) scale(0.81)"><path class="spk d4" d="M0 -3C.4 -.8 .8 -.4 3 0C.8 .4 .4 .8 0 3C-.4 .8 -.8 .4 -3 0C-.8 -.4 -.4 -.8 0 -3Z"/></g><g transform="translate(74.2 9.4) scale(1.35)"><path class="spk d1" d="M0 -3C.4 -.8 .8 -.4 3 0C.8 .4 .4 .8 0 3C-.4 .8 -.8 .4 -3 0C-.8 -.4 -.4 -.8 0 -3Z"/></g><g transform="translate(170.9 26.1) scale(0.77)"><path class="spk d2" d="M0 -3C.4 -.8 .8 -.4 3 0C.8 .4 .4 .8 0 3C-.4 .8 -.8 .4 -3 0C-.8 -.4 -.4 -.8 0 -3Z"/></g><g transform="translate(73.7 62) scale(1.28)"><path class="spk d3" d="M0 -3C.4 -.8 .8 -.4 3 0C.8 .4 .4 .8 0 3C-.4 .8 -.8 .4 -3 0C-.8 -.4 -.4 -.8 0 -3Z"/></g><g transform="translate(106.7 13.5) scale(0.92)"><path class="spk d4" d="M0 -3C.4 -.8 .8 -.4 3 0C.8 .4 .4 .8 0 3C-.4 .8 -.8 .4 -3 0C-.8 -.4 -.4 -.8 0 -3Z"/></g><g transform="translate(135.4 47.5) scale(0.55)"><path class="spk d1" d="M0 -3C.4 -.8 .8 -.4 3 0C.8 .4 .4 .8 0 3C-.4 .8 -.8 .4 -3 0C-.8 -.4 -.4 -.8 0 -3Z"/></g><g transform="translate(61.5 35.4) scale(1.0)"><path class="spk d2" d="M0 -3C.4 -.8 .8 -.4 3 0C.8 .4 .4 .8 0 3C-.4 .8 -.8 .4 -3 0C-.8 -.4 -.4 -.8 0 -3Z"/></g><g transform="translate(163.4 12.1) scale(0.62)"><path class="spk d3" d="M0 -3C.4 -.8 .8 -.4 3 0C.8 .4 .4 .8 0 3C-.4 .8 -.8 .4 -3 0C-.8 -.4 -.4 -.8 0 -3Z"/></g><g transform="translate(102.7 62) scale(0.81)"><path class="spk d4" d="M0 -3C.4 -.8 .8 -.4 3 0C.8 .4 .4 .8 0 3C-.4 .8 -.8 .4 -3 0C-.8 -.4 -.4 -.8 0 -3Z"/></g></svg>
           <svg class="bulan3" viewBox="0 0 140 140" aria-hidden="true">
             <defs>
@@ -44,13 +44,13 @@
             <g mask="url(#bn-mask)" opacity=".28" fill="#b9741a"><circle cx="30" cy="84" r="6"/><circle cx="42" cy="104" r="4"/><circle cx="24" cy="66" r="3.4"/><circle cx="50" cy="92" r="2.6"/></g>
             <path d="M26 46A44 44 0 0 0 40 112" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.4" stroke-linecap="round"/>
           </svg>
-          <div class="salam d-flex flex-column align-items-center"><span class="ar-salam">عيد مبارك</span><span class="lt-salam">Taqabbalallahu minna wa minkum</span></div>
+          <div class="salam d-flex flex-column align-items-end"><span class="ar-salam">عيد مبارك</span><span class="lt-salam">Taqabbalallahu minna wa minkum</span></div>
           <div class="lokasi rounded-pill border"><b>MONUMEN AREK LANCOR</b><i>&bull;</i><span>PAMEKASAN, MADURA</span></div>
         </div>
 
         <!-- Layer 3: Panel Judul Utama (Bootstrap 5.3.3 Card) -->
         <div class="card hud-card hud-gold pn-judul rounded-4 border-2 shadow">
-          <div class="card-body d-flex flex-column align-items-center justify-content-center p-1">
+          <div class="card-body d-flex flex-column align-items-center justify-content-center">
             <h1 class="judul m-0"><span class="j1">HOW EID</span><br><span class="j2">UNITES THE WORLD!</span></h1>
             <p class="subjudul m-0">Gratitude &bull; Forgiveness &amp; Madura Traditions</p>
             <div class="sisa d-flex align-items-center rounded-pill border">
@@ -61,75 +61,42 @@
           </div>
         </div>
 
-        <!-- Layer 4: Grid 4 Kartu Bootstrap 5.3.3 (Two-Tier Card + 3D Pedestal Chamber) -->
-        <div class="kisi container-fluid px-0">
-          <div class="row g-2 h-100 mx-0">
+        <!-- Layer 4: Grid 2x2 Bootstrap 5.3.3 (4 Kartu Lengkap Sejajar Grid) -->
+        <div class="kisi">
+          <div class="row g-0 h-100 m-0 justify-content-between align-content-between">
 
-            <!-- KARTU 1: 3D BUMI GLOBAL -->
-            <div class="col-6 d-flex px-1">
-              <div class="card hud-card kt w-100 h-100 rounded-4 overflow-hidden">
-                <div class="card-header d-flex align-items-center justify-content-between py-0 px-2 border-bottom">
+            <!-- KARTU 01 (Kiri Atas): 3D BUMI GLOBAL -->
+            <div class="col-6 d-flex p-0">
+              <div class="card hud-card kt w-100 h-100 rounded-4 border-2 overflow-hidden">
+                <div class="card-header d-flex align-items-center justify-content-between py-0 border-bottom">
                   <span class="d-flex align-items-center gap-1"><i class="hud-dot"></i><h3>HISTORY</h3></span>
                   <span class="hud-tag">01</span>
                 </div>
-                <div class="card-body d-flex flex-row align-items-center p-1">
+                <div class="card-body d-flex flex-row align-items-center">
                   <div class="ik-chamber rounded-3 border d-flex align-items-center justify-content-center">
                     <div class="ik ik-bumi4" aria-hidden="true">
-                      <svg class="bumi-cincin" viewBox="0 0 64 64">
-                        <defs>
-                          <linearGradient id="bm-orb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3ff0ff"/><stop offset=".5" stop-color="#ffc94d"/><stop offset="1" stop-color="#3ff0ff" stop-opacity=".2"/></linearGradient>
-                        </defs>
-                        <ellipse class="cn" cx="32" cy="59" rx="23" ry="4.5"/>
-                        <ellipse class="cn c2" cx="32" cy="59" rx="14" ry="2.8"/>
-                        <ellipse cx="32" cy="29" rx="30" ry="10.5" transform="rotate(-24 32 29)" fill="none" stroke="url(#bm-orb)" stroke-width="1.3" stroke-dasharray="5 3"/>
-                        <ellipse cx="32" cy="29" rx="30" ry="10.5" transform="rotate(24 32 29)" fill="none" stroke="#3ff0ff" stroke-opacity=".5" stroke-width="1"/>
-                        <circle class="satelit s1" cx="6" cy="40" r="2.2" fill="#ffc94d"/>
-                        <circle class="satelit s2" cx="58" cy="18" r="2" fill="#3ff0ff"/>
-                      </svg>
-                      <canvas class="bumi-kanvas" width="128" height="128"></canvas>
+                      <canvas class="ik-orbit-belakang" width="200" height="200"></canvas>
+                      <canvas class="bumi-kanvas" width="140" height="140"></canvas>
+                      <canvas class="ik-orbit-depan" width="200" height="200"></canvas>
                     </div>
                   </div>
-                  <div class="kt-isi">
+                  <div class="kt-isi text-start">
                     <p class="m-0">A day of joy celebrated since 2 AH, uniting <b>billions of hearts</b> in gratitude.</p>
                   </div>
                 </div>
               </div>
             </div>
 
-            <!-- KARTU 2: IKON 3D CYBER SECURITY MODEL TERBARU -->
-            <div class="col-6 d-flex px-1">
-              <div class="card hud-card kt h-hijau w-100 h-100 rounded-4 overflow-hidden">
-                <div class="card-header d-flex align-items-center justify-content-between py-0 px-2 border-bottom">
+            <!-- KARTU 02 (Kanan Atas): IKON 3D CYBER SECURITY MODEL TERBARU -->
+            <div class="col-6 d-flex p-0">
+              <div class="card hud-card kt h-hijau w-100 h-100 rounded-4 border-2 overflow-hidden">
+                <div class="card-header d-flex align-items-center justify-content-between py-0 border-bottom">
                   <span class="hud-tag">02</span>
                   <span class="d-flex align-items-center gap-1"><h3>FORGIVENESS : ACTIVE</h3><i class="hud-dot dot-hijau"></i></span>
                 </div>
-                <div class="card-body d-flex flex-row-reverse align-items-center p-1">
+                <div class="card-body d-flex flex-row-reverse align-items-center">
                   <div class="ik-chamber rounded-3 border d-flex align-items-center justify-content-center">
-                    <svg class="ik i3d ik-peris3" viewBox="0 0 64 64" aria-hidden="true">
-                      <defs>
-                        <linearGradient id="sp-rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".4" stop-color="#4ce8ff"/><stop offset=".75" stop-color="#ffc94d"/><stop offset="1" stop-color="#0b3b9c"/></linearGradient>
-                        <linearGradient id="sp-kiri" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#45c2ff"/><stop offset="1" stop-color="#1152c4"/></linearGradient>
-                        <linearGradient id="sp-kanan" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b74e4"/><stop offset="1" stop-color="#072268"/></linearGradient>
-                        <linearGradient id="sp-logam" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#d4f7ff"/><stop offset="1" stop-color="#69b8eb"/></linearGradient>
-                        <clipPath id="sp-clip"><path d="M32 9L48.5 16V30.5C48.5 41 42 47.5 32 52C22 47.5 15.5 41 15.5 30.5V16Z"/></clipPath>
-                      </defs>
-                      <ellipse class="cn" cx="32" cy="59" rx="22" ry="4.5"/><ellipse class="cn c2" cx="32" cy="59" rx="14" ry="2.8"/>
-                      <circle class="aura" cx="32" cy="30" r="26"/>
-                      <path d="M33.8 7.5L53.8 15.2V31.5C53.8 44.5 45.8 52.8 33.8 57.8C21.8 52.8 13.8 44.5 13.8 31.5V15.2Z" fill="#030e2e"/>
-                      <path d="M32 5L52 13V30C52 43 44 51.2 32 56.2C20 51.2 12 43 12 30V13Z" fill="url(#sp-rim)"/>
-                      <path d="M32 9L15.5 16V30.5C15.5 41 22 47.5 32 52Z" fill="url(#sp-kiri)"/>
-                      <path d="M32 9L48.5 16V30.5C48.5 41 42 47.5 32 52Z" fill="url(#sp-kanan)"/>
-                      <g clip-path="url(#sp-clip)">
-                        <polygon points="32,14 43,20.5 43,33.5 32,40 21,33.5 21,20.5" fill="none" stroke="#9ef4ff" stroke-opacity=".5" stroke-width="1"/>
-                        <rect class="scan-peris" x="14" y="12" width="36" height="2.4" fill="#39ff88" opacity=".9"/>
-                      </g>
-                      <circle cx="32" cy="31" r="11.5" fill="rgba(2,12,34,.6)" stroke="#39ff88" stroke-width="1.4" stroke-dasharray="4 2"/>
-                      <path d="M27.5 29.5v-4.2a4.5 4.5 0 0 1 9 0v4.2" fill="none" stroke="url(#sp-logam)" stroke-width="2.8" stroke-linecap="round"/>
-                      <rect x="24.5" y="29.5" width="15" height="12" rx="2.5" fill="url(#sp-logam)"/>
-                      <rect x="24.5" y="35.5" width="15" height="6" rx="2" fill="#2b6cb0" opacity=".38"/>
-                      <circle cx="32" cy="34" r="1.9" fill="#072268"/><path d="M32 35v3.3" stroke="#072268" stroke-width="1.7" stroke-linecap="round"/>
-                      <circle class="atk" cx="8" cy="10" r="2" style="--sx:-9px;--sy:-7px"/><circle class="atk" cx="56" cy="12" r="2" style="--sx:9px;--sy:-8px;animation-delay:.9s"/><circle class="atk" cx="57" cy="40" r="2" style="--sx:9px;--sy:5px;animation-delay:1.7s"/>
-                    </svg>
+                    <canvas class="ik ik-cyber-kanvas" width="200" height="200" aria-hidden="true"></canvas>
                   </div>
                   <div class="kt-isi text-end">
                     <p class="m-0">Grudges cleared. Hearts reconciled. <b>A fresh start for everyone.</b></p>
@@ -138,94 +105,34 @@
               </div>
             </div>
 
-            <!-- KARTU 3: IKON 3D LOKASI TERBARU (SAMA MODEL LAMA + HOLOGRAM 3D) -->
-            <div class="col-6 d-flex px-1">
-              <div class="card hud-card kt h-cyan w-100 h-100 rounded-4 overflow-hidden">
-                <div class="card-header d-flex align-items-center justify-content-between py-0 px-2 border-bottom">
+            <!-- KARTU 03 (Kiri Bawah): IKON 3D LOKASI TERBARU -->
+            <div class="col-6 d-flex p-0">
+              <div class="card hud-card kt h-cyan w-100 h-100 rounded-4 border-2 overflow-hidden">
+                <div class="card-header d-flex align-items-center justify-content-between py-0 border-bottom">
                   <span class="d-flex align-items-center gap-1"><i class="hud-dot"></i><h3>LOCAL DATA</h3></span>
                   <span class="hud-tag">03</span>
                 </div>
-                <div class="card-body d-flex flex-row align-items-center p-1">
+                <div class="card-body d-flex flex-row align-items-center">
                   <div class="ik-chamber rounded-3 border d-flex align-items-center justify-content-center">
-                    <svg class="ik i3d ik-pin3" viewBox="0 0 64 64" aria-hidden="true">
-                      <defs>
-                        <radialGradient id="pn-badan" cx=".3" cy=".24" r=".95"><stop offset="0" stop-color="#ffc4c4"/><stop offset=".38" stop-color="#f2354e"/><stop offset="1" stop-color="#70071e"/></radialGradient>
-                        <radialGradient id="pn-dalam" cx=".38" cy=".32" r=".72"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c2d4e8"/></radialGradient>
-                        <linearGradient id="pn-ubin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3ff0ff" stop-opacity=".65"/><stop offset="1" stop-color="#165ec9" stop-opacity=".22"/></linearGradient>
-                      </defs>
-                      <path d="M32 43L60 52L32 61L4 52Z" fill="url(#pn-ubin)" stroke="var(--a)" stroke-width="1.2"/>
-                      <path d="M18 47.5L46 56.5M46 47.5L18 56.5" stroke="#c8f7ff" stroke-opacity=".55" stroke-width=".8"/>
-                      <circle cx="32" cy="43" r="1.4" fill="#ffc94d"/><circle cx="60" cy="52" r="1.4" fill="#ffc94d"/><circle cx="32" cy="61" r="1.4" fill="#ffc94d"/><circle cx="4" cy="52" r="1.4" fill="#ffc94d"/>
-                      <ellipse class="radar r1" cx="32" cy="52" rx="8.5" ry="3.1"/><ellipse class="radar r2" cx="32" cy="52" rx="8.5" ry="3.1"/>
-                      <ellipse cx="32" cy="52" rx="7.2" ry="2.4" fill="#000" opacity=".45"/>
-                      <path class="arc" d="M3 45Q11 24 23 29" fill="none" stroke="#ffc94d" stroke-width="1.4"/>
-                      <g class="pin-apung">
-                        <path d="M32 4C21.2 4 13.5 11.8 13.5 22C13.5 34.8 32 51.5 32 51.5C32 51.5 50.5 34.8 50.5 22C50.5 11.8 42.8 4 32 4Z" fill="url(#pn-badan)"/>
-                        <path d="M32 4C21.2 4 13.5 11.8 13.5 22C13.5 27.6 16.6 32.8 20.8 37.8" fill="none" stroke="#fff" stroke-opacity=".48" stroke-width="1.3"/>
-                        <ellipse cx="24" cy="13.5" rx="4.6" ry="8" transform="rotate(30 24 13.5)" fill="#fff" opacity=".45"/>
-                        <circle cx="32" cy="22.4" r="9.2" fill="#4f0512" opacity=".6"/>
-                        <circle cx="32" cy="21.8" r="7.8" fill="url(#pn-dalam)"/>
-                        <circle cx="32" cy="21.8" r="3.2" fill="#ee3b52" opacity=".35"/>
-                      </g>
-                    </svg>
+                    <canvas class="ik ik-lokasi-kanvas" width="200" height="200" aria-hidden="true"></canvas>
                   </div>
-                  <div class="kt-isi">
+                  <div class="kt-isi text-start">
                     <p class="m-0">From Tellasan and toron in Madura to the global takbir. <b>Are you ready to celebrate?</b></p>
                   </div>
                 </div>
               </div>
             </div>
 
-            <!-- KARTU 4: IKON 3D HUMAN BRAIN ANATOMIS -->
-            <div class="col-6 d-flex px-1">
-              <div class="card hud-card kt w-100 h-100 rounded-4 overflow-hidden">
-                <div class="card-header d-flex align-items-center justify-content-between py-0 px-2 border-bottom">
+            <!-- KARTU 04 (Kanan Bawah): IKON 3D HUMAN BRAIN ANATOMIS -->
+            <div class="col-6 d-flex p-0">
+              <div class="card hud-card kt w-100 h-100 rounded-4 border-2 overflow-hidden">
+                <div class="card-header d-flex align-items-center justify-content-between py-0 border-bottom">
                   <span class="hud-tag">04</span>
                   <span class="d-flex align-items-center gap-1"><h3>SMART SYSTEM : ON</h3><i class="hud-dot dot-emas"></i></span>
                 </div>
-                <div class="card-body d-flex flex-row-reverse align-items-center p-1">
+                <div class="card-body d-flex flex-row-reverse align-items-center">
                   <div class="ik-chamber rounded-3 border d-flex align-items-center justify-content-center">
-                    <svg class="ik i3d ik-otak3" viewBox="0 0 64 64" aria-hidden="true">
-                      <defs>
-                        <radialGradient id="ot-isi" cx=".36" cy=".25" r=".88"><stop offset="0" stop-color="#c2f6ff"/><stop offset=".42" stop-color="#2989ff"/><stop offset=".85" stop-color="#0d329c"/><stop offset="1" stop-color="#061854"/></radialGradient>
-                        <linearGradient id="ot-kecil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#48a8ff"/><stop offset="1" stop-color="#0a2470"/></linearGradient>
-                        <g id="ot-sulci" fill="none" stroke-linecap="round" stroke-linejoin="round">
-                          <path d="M18 10C21 13 16 16 20 19C24 22 27 18 30 20"/>
-                          <path d="M11 19C15 18 18 22 22 21C26 20 28 23 31 22"/>
-                          <path d="M8 27C13 26 16 30 22 29C26 28 29 30 31 29"/>
-                          <path d="M11 34C16 32 19 36 24 35C28 34 30 36 31 35"/>
-                          <path d="M15 13C14 17 17 20 14 24"/>
-                          <path d="M24 12C26 16 23 20 25 25"/>
-                          <path d="M18 28C19 31 17 34 19 37"/>
-                        </g>
-                      </defs>
-                      <ellipse class="cn" cx="32" cy="59" rx="20" ry="4.2"/><ellipse class="cn c2" cx="32" cy="59" rx="12" ry="2.6"/>
-                      <circle cx="32" cy="27" r="26" fill="var(--a)" opacity=".15"/>
-                      <!-- Brainstem -->
-                      <path d="M28.5 44C29 49 30.5 53 32 57C33.5 53 35 49 35.5 44Z" fill="url(#ot-kecil)" stroke="var(--a)" stroke-width="1.1"/>
-                      <path d="M29.5 47H34.5M30 50H34" stroke="#9ef4ff" stroke-opacity=".65" stroke-width=".8"/>
-                      <!-- Cerebellum -->
-                      <path d="M16 38C15 44 21 48 29 46V40Z" fill="url(#ot-kecil)" stroke="var(--a)" stroke-width="1.1"/>
-                      <path d="M48 38C49 44 43 48 35 46V40Z" fill="url(#ot-kecil)" stroke="var(--a)" stroke-width="1.1"/>
-                      <path d="M17.5 41.5H28M18.5 44H28M36 41.5H46.5M36 44H45.5" stroke="#b8f8ff" stroke-opacity=".6" stroke-width=".8" stroke-linecap="round"/>
-                      <!-- Hemisfer Kiri & Kanan Otak Manusia -->
-                      <path d="M31.2 7.5C26 5.5 18 7.5 14.5 12.5C9.5 13.5 6.5 18.5 8 23.5C4.5 27.5 6.5 34.5 12 36.5C13.5 41.5 20 43.5 26.5 41.5C29 42.5 30.8 42.5 31.2 41.5Z" fill="url(#ot-isi)" stroke="var(--a)" stroke-width="1.35" stroke-linejoin="round"/>
-                      <path d="M32.8 7.5C38 5.5 46 7.5 49.5 12.5C54.5 13.5 57.5 18.5 56 23.5C59.5 27.5 57.5 34.5 52 36.5C50.5 41.5 44 43.5 37.5 41.5C35 42.5 33.2 42.5 32.8 41.5Z" fill="url(#ot-isi)" stroke="var(--a)" stroke-width="1.35" stroke-linejoin="round"/>
-                      <use href="#ot-sulci" stroke="#041447" stroke-width="2" opacity=".88"/>
-                      <use href="#ot-sulci" transform="translate(.7 .8)" stroke="#c4f8ff" stroke-width=".95" opacity=".7"/>
-                      <use href="#ot-sulci" transform="translate(64 0) scale(-1 1)" stroke="#041447" stroke-width="2" opacity=".88"/>
-                      <use href="#ot-sulci" transform="translate(63.3 .8) scale(-1 1)" stroke="#c4f8ff" stroke-width=".95" opacity=".7"/>
-                      <path d="M32 7.5V42" stroke="#031038" stroke-width="1.8"/>
-                      <ellipse cx="20" cy="13.5" rx="6.5" ry="3.2" transform="rotate(-24 20 13.5)" fill="#fff" opacity=".4"/>
-                      <ellipse cx="44" cy="13.5" rx="6.5" ry="3.2" transform="rotate(24 44 13.5)" fill="#fff" opacity=".4"/>
-                      <g fill="none" stroke="#ffc94d" stroke-width="1.3" stroke-linecap="round">
-                        <path class="sinyal" d="M11 19C15 18 18 22 22 21C26 20 28 23 31 22"/>
-                        <path class="sinyal" d="M53 19C49 18 46 22 42 21C38 20 36 23 33 22"/>
-                        <path class="sinyal" d="M11 34C16 32 19 36 24 35"/>
-                        <path class="sinyal" d="M53 34C48 32 45 36 40 35"/>
-                      </g>
-                      <circle class="nod n1" cx="22" cy="21" r="1.7"/><circle class="nod n2" cx="42" cy="21" r="1.7"/><circle class="nod n3" cx="24" cy="35" r="1.7"/><circle class="nod n4" cx="40" cy="35" r="1.7"/><circle class="nod n2" cx="20" cy="19" r="1.5"/><circle class="nod n1" cx="44" cy="19" r="1.5"/>
-                    </svg>
+                    <canvas class="ik ik-brain-kanvas" width="200" height="200" aria-hidden="true"></canvas>
                   </div>
                   <div class="kt-isi text-end">
                     <p class="m-0">Konten berganti otomatis 00.00 WIB. <small>BERIKUTNYA</small> <i id="hitung">--:--:--</i></p>
@@ -237,152 +144,32 @@
           </div>
         </div>
 
-        <!-- Layer 5: Panel Ayat Hari Ini + 2 Ikon 3D Belah Ketupat Bervolume (#1 & #2) -->
-        <div class="card hud-card hud-gold pn-ayat rounded-4 border-2 shadow">
+        <!-- Layer 5: Panel Ayat Hari Ini + 2 Ikon 3D Belah Ketupat (#1 & #2 di Dalam Border) -->
+        <div class="card hud-card hud-gold pn-ayat rounded-4 border-2 shadow overflow-hidden">
           <div class="card-body d-flex flex-column align-items-center justify-content-center text-center" id="ayat">
             <div class="lb" id="label">[ AYAT HARI INI ]</div>
             <div class="ar" id="arab">&gt; memuat ayat...</div>
             <div class="at" id="arti"></div>
             <div class="rf" id="ref"></div>
           </div>
-
-          <!-- Ketupat 3D #1 (Kiri Ayat - Prisma Belah Ketupat 3D Tebal & Anyaman Timbul) -->
-          <svg class="ketupat kt-kiri1 i3d" viewBox="0 0 80 112" aria-hidden="true">
-            <defs>
-              <!-- Pencahayaan 4 Faset Piramida 3D + Sisi Ekstrusi 3D -->
-              <linearGradient id="k3-tl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffad1"/><stop offset=".55" stop-color="#e8f562"/><stop offset="1" stop-color="#a2d936"/></linearGradient>
-              <linearGradient id="k3-tr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a4e848"/><stop offset=".6" stop-color="#4cb839"/><stop offset="1" stop-color="#216e1b"/></linearGradient>
-              <linearGradient id="k3-bl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffdc6b"/><stop offset=".6" stop-color="#d4961c"/><stop offset="1" stop-color="#7d4f04"/></linearGradient>
-              <linearGradient id="k3-br" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a8c28"/><stop offset=".6" stop-color="#1b5414"/><stop offset="1" stop-color="#0a2608"/></linearGradient>
-              <linearGradient id="k3-rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe985"/><stop offset=".5" stop-color="#8c5a08"/><stop offset="1" stop-color="#0c2b0a"/></linearGradient>
-              <linearGradient id="k3-pita1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff099"/><stop offset="1" stop-color="#b87e14"/></linearGradient>
-              <linearGradient id="k3-pita2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8be043"/><stop offset="1" stop-color="#236b19"/></linearGradient>
-              <clipPath id="k3-clip"><polygon points="38,20 66,48 38,76 10,48"/></clipPath>
-            </defs>
-            <!-- Gantungan & Simpul Anyaman Janur 3D di Atas -->
-            <path d="M38 0V14" stroke="url(#k3-pita1)" stroke-width="2.4" stroke-linecap="round"/>
-            <ellipse cx="38" cy="15.5" rx="8" ry="3.8" fill="url(#k3-pita2)" stroke="#fff099" stroke-width=".8"/>
-            <path d="M31 15C33 11 43 11 45 15" fill="none" stroke="#fff6b8" stroke-width="1.3"/>
-            <!-- Ekstrusi Ketebalan 3D Belakang (Memberi Efek 3D Tebal Nyata) -->
-            <polygon points="41.5,21.5 69.5,49.5 41.5,77.5 13.5,49.5" fill="url(#k3-rim)"/>
-            <!-- 4 Bidang Piramida Belah Ketupat 3D (Puncak Tengah Menonjol ke Depan) -->
-            <polygon points="38,20 38,48 10,48" fill="url(#k3-tl)"/>
-            <polygon points="38,20 66,48 38,48" fill="url(#k3-tr)"/>
-            <polygon points="10,48 38,48 38,76" fill="url(#k3-bl)"/>
-            <polygon points="38,48 66,48 38,76" fill="url(#k3-br)"/>
-            <!-- Anyaman Pita Janur 3D Timbul (Bayangan Bawah + Pita + Sorotan Atas) -->
-            <g clip-path="url(#k3-clip)" fill="none">
-              <!-- Alur diagonal kiri-atas ke kanan-bawah -->
-              <path d="M18 28L58 68M26 20L66 60M10 36L50 76" stroke="rgba(8,24,6,.62)" stroke-width="2.6"/>
-              <path d="M19.2 26.8L59.2 66.8M27.2 18.8L67.2 58.8M11.2 34.8L51.2 74.8" stroke="rgba(255,252,210,.72)" stroke-width="1.2"/>
-              <!-- Alur diagonal kanan-atas ke kiri-bawah -->
-              <path d="M58 28L18 68M50 20L10 60M66 36L26 76" stroke="rgba(8,24,6,.62)" stroke-width="2.6"/>
-              <path d="M56.8 26.8L16.8 66.8M48.8 18.8L8.8 58.8M64.8 34.8L24.8 74.8" stroke="rgba(255,252,210,.72)" stroke-width="1.2"/>
-              <!-- Kotak Anyaman Tengah 3D -->
-              <polygon points="38,34 52,48 38,62 24,48" stroke="rgba(255,248,195,.78)" stroke-width="1.4"/>
-            </g>
-            <!-- Puncak Piramida 3D Highlight & Garis Sumbu -->
-            <path d="M38 20V76M10 48H66" stroke="rgba(255,255,230,.45)" stroke-width=".9"/>
-            <circle cx="38" cy="48" r="2.6" fill="#fffbe0" opacity=".85"/>
-            <polygon points="38,20 66,48 38,76 10,48" fill="none" stroke="#ffef9e" stroke-width="1.4"/>
-            <!-- Dua Ekor Pita Janur 3D Melengkung di Bawah -->
-            <path d="M35.5 75Q26 90 19 107L25 109Q32 92 38 76Z" fill="url(#k3-pita1)" stroke="#fff099" stroke-width=".7"/>
-            <path d="M29 89L22 108" stroke="rgba(90,55,5,.55)" stroke-width=".8"/>
-            <path d="M40.5 75Q50 90 57 107L51 109Q44 92 38 76Z" fill="url(#k3-pita2)" stroke="#fff099" stroke-width=".7"/>
-            <path d="M47 89L54 108" stroke="rgba(10,40,8,.6)" stroke-width=".8"/>
-          </svg>
-
-          <!-- Ketupat 3D #2 (Kanan Ayat) -->
-          <svg class="ketupat kt-kanan1 i3d" viewBox="0 0 80 112" aria-hidden="true">
-            <path d="M38 0V14" stroke="url(#k3-pita1)" stroke-width="2.4" stroke-linecap="round"/>
-            <ellipse cx="38" cy="15.5" rx="8" ry="3.8" fill="url(#k3-pita2)" stroke="#fff099" stroke-width=".8"/>
-            <path d="M31 15C33 11 43 11 45 15" fill="none" stroke="#fff6b8" stroke-width="1.3"/>
-            <polygon points="41.5,21.5 69.5,49.5 41.5,77.5 13.5,49.5" fill="url(#k3-rim)"/>
-            <polygon points="38,20 38,48 10,48" fill="url(#k3-tl)"/>
-            <polygon points="38,20 66,48 38,48" fill="url(#k3-tr)"/>
-            <polygon points="10,48 38,48 38,76" fill="url(#k3-bl)"/>
-            <polygon points="38,48 66,48 38,76" fill="url(#k3-br)"/>
-            <g clip-path="url(#k3-clip)" fill="none">
-              <path d="M18 28L58 68M26 20L66 60M10 36L50 76" stroke="rgba(8,24,6,.62)" stroke-width="2.6"/>
-              <path d="M19.2 26.8L59.2 66.8M27.2 18.8L67.2 58.8M11.2 34.8L51.2 74.8" stroke="rgba(255,252,210,.72)" stroke-width="1.2"/>
-              <path d="M58 28L18 68M50 20L10 60M66 36L26 76" stroke="rgba(8,24,6,.62)" stroke-width="2.6"/>
-              <path d="M56.8 26.8L16.8 66.8M48.8 18.8L8.8 58.8M64.8 34.8L24.8 74.8" stroke="rgba(255,252,210,.72)" stroke-width="1.2"/>
-              <polygon points="38,34 52,48 38,62 24,48" stroke="rgba(255,248,195,.78)" stroke-width="1.4"/>
-            </g>
-            <path d="M38 20V76M10 48H66" stroke="rgba(255,255,230,.45)" stroke-width=".9"/>
-            <circle cx="38" cy="48" r="2.6" fill="#fffbe0" opacity=".85"/>
-            <polygon points="38,20 66,48 38,76 10,48" fill="none" stroke="#ffef9e" stroke-width="1.4"/>
-            <path d="M35.5 75Q26 90 19 107L25 109Q32 92 38 76Z" fill="url(#k3-pita1)" stroke="#fff099" stroke-width=".7"/>
-            <path d="M29 89L22 108" stroke="rgba(90,55,5,.55)" stroke-width=".8"/>
-            <path d="M40.5 75Q50 90 57 107L51 109Q44 92 38 76Z" fill="url(#k3-pita2)" stroke="#fff099" stroke-width=".7"/>
-            <path d="M47 89L54 108" stroke="rgba(10,40,8,.6)" stroke-width=".8"/>
-          </svg>
+          <canvas class="ketupat-kanvas kt-kiri1" data-fase="0" width="240" height="320" aria-hidden="true"></canvas>
+          <canvas class="ketupat-kanvas kt-kanan1" data-fase="1.6" width="240" height="320" aria-hidden="true"></canvas>
         </div>
 
-        <!-- Layer 6: Panel Hadis Hari Ini + 2 Ikon 3D Belah Ketupat Bervolume (#3 & #4) -->
-        <div class="card hud-card hud-gold pn-hadis rounded-4 border-2 shadow">
+        <!-- Layer 6: Panel Hadis Hari Ini + 2 Ikon 3D Belah Ketupat (#3 & #4 di Dalam Border) -->
+        <div class="card hud-card hud-gold pn-hadis rounded-4 border-2 shadow overflow-hidden">
           <div class="card-body d-flex flex-column justify-content-center" id="hadis">
             <div class="kp d-flex justify-content-between align-items-baseline"><span class="lb">[ HADIS HARI INI ]</span><span class="rf" id="hhref"></span></div>
             <div class="ht" id="hteks">&gt; memuat hadis...</div>
             <div class="dr" id="hderajat"></div>
           </div>
-
-          <!-- Ketupat 3D #3 (Kiri Hadis) -->
-          <svg class="ketupat kt-kiri2 i3d" viewBox="0 0 80 112" aria-hidden="true">
-            <path d="M38 0V14" stroke="url(#k3-pita1)" stroke-width="2.4" stroke-linecap="round"/>
-            <ellipse cx="38" cy="15.5" rx="8" ry="3.8" fill="url(#k3-pita2)" stroke="#fff099" stroke-width=".8"/>
-            <path d="M31 15C33 11 43 11 45 15" fill="none" stroke="#fff6b8" stroke-width="1.3"/>
-            <polygon points="41.5,21.5 69.5,49.5 41.5,77.5 13.5,49.5" fill="url(#k3-rim)"/>
-            <polygon points="38,20 38,48 10,48" fill="url(#k3-tl)"/>
-            <polygon points="38,20 66,48 38,48" fill="url(#k3-tr)"/>
-            <polygon points="10,48 38,48 38,76" fill="url(#k3-bl)"/>
-            <polygon points="38,48 66,48 38,76" fill="url(#k3-br)"/>
-            <g clip-path="url(#k3-clip)" fill="none">
-              <path d="M18 28L58 68M26 20L66 60M10 36L50 76" stroke="rgba(8,24,6,.62)" stroke-width="2.6"/>
-              <path d="M19.2 26.8L59.2 66.8M27.2 18.8L67.2 58.8M11.2 34.8L51.2 74.8" stroke="rgba(255,252,210,.72)" stroke-width="1.2"/>
-              <path d="M58 28L18 68M50 20L10 60M66 36L26 76" stroke="rgba(8,24,6,.62)" stroke-width="2.6"/>
-              <path d="M56.8 26.8L16.8 66.8M48.8 18.8L8.8 58.8M64.8 34.8L24.8 74.8" stroke="rgba(255,252,210,.72)" stroke-width="1.2"/>
-              <polygon points="38,34 52,48 38,62 24,48" stroke="rgba(255,248,195,.78)" stroke-width="1.4"/>
-            </g>
-            <path d="M38 20V76M10 48H66" stroke="rgba(255,255,230,.45)" stroke-width=".9"/>
-            <circle cx="38" cy="48" r="2.6" fill="#fffbe0" opacity=".85"/>
-            <polygon points="38,20 66,48 38,76 10,48" fill="none" stroke="#ffef9e" stroke-width="1.4"/>
-            <path d="M35.5 75Q26 90 19 107L25 109Q32 92 38 76Z" fill="url(#k3-pita1)" stroke="#fff099" stroke-width=".7"/>
-            <path d="M29 89L22 108" stroke="rgba(90,55,5,.55)" stroke-width=".8"/>
-            <path d="M40.5 75Q50 90 57 107L51 109Q44 92 38 76Z" fill="url(#k3-pita2)" stroke="#fff099" stroke-width=".7"/>
-            <path d="M47 89L54 108" stroke="rgba(10,40,8,.6)" stroke-width=".8"/>
-          </svg>
-
-          <!-- Ketupat 3D #4 (Kanan Hadis) -->
-          <svg class="ketupat kt-kanan2 i3d" viewBox="0 0 80 112" aria-hidden="true">
-            <path d="M38 0V14" stroke="url(#k3-pita1)" stroke-width="2.4" stroke-linecap="round"/>
-            <ellipse cx="38" cy="15.5" rx="8" ry="3.8" fill="url(#k3-pita2)" stroke="#fff099" stroke-width=".8"/>
-            <path d="M31 15C33 11 43 11 45 15" fill="none" stroke="#fff6b8" stroke-width="1.3"/>
-            <polygon points="41.5,21.5 69.5,49.5 41.5,77.5 13.5,49.5" fill="url(#k3-rim)"/>
-            <polygon points="38,20 38,48 10,48" fill="url(#k3-tl)"/>
-            <polygon points="38,20 66,48 38,48" fill="url(#k3-tr)"/>
-            <polygon points="10,48 38,48 38,76" fill="url(#k3-bl)"/>
-            <polygon points="38,48 66,48 38,76" fill="url(#k3-br)"/>
-            <g clip-path="url(#k3-clip)" fill="none">
-              <path d="M18 28L58 68M26 20L66 60M10 36L50 76" stroke="rgba(8,24,6,.62)" stroke-width="2.6"/>
-              <path d="M19.2 26.8L59.2 66.8M27.2 18.8L67.2 58.8M11.2 34.8L51.2 74.8" stroke="rgba(255,252,210,.72)" stroke-width="1.2"/>
-              <path d="M58 28L18 68M50 20L10 60M66 36L26 76" stroke="rgba(8,24,6,.62)" stroke-width="2.6"/>
-              <path d="M56.8 26.8L16.8 66.8M48.8 18.8L8.8 58.8M64.8 34.8L24.8 74.8" stroke="rgba(255,252,210,.72)" stroke-width="1.2"/>
-              <polygon points="38,34 52,48 38,62 24,48" stroke="rgba(255,248,195,.78)" stroke-width="1.4"/>
-            </g>
-            <path d="M38 20V76M10 48H66" stroke="rgba(255,255,230,.45)" stroke-width=".9"/>
-            <circle cx="38" cy="48" r="2.6" fill="#fffbe0" opacity=".85"/>
-            <polygon points="38,20 66,48 38,76 10,48" fill="none" stroke="#ffef9e" stroke-width="1.4"/>
-            <path d="M35.5 75Q26 90 19 107L25 109Q32 92 38 76Z" fill="url(#k3-pita1)" stroke="#fff099" stroke-width=".7"/>
-            <path d="M29 89L22 108" stroke="rgba(90,55,5,.55)" stroke-width=".8"/>
-            <path d="M40.5 75Q50 90 57 107L51 109Q44 92 38 76Z" fill="url(#k3-pita2)" stroke="#fff099" stroke-width=".7"/>
-            <path d="M47 89L54 108" stroke="rgba(10,40,8,.6)" stroke-width=".8"/>
-          </svg>
+          <canvas class="ketupat-kanvas kt-kiri2" data-fase="3.1" width="240" height="320" aria-hidden="true"></canvas>
+          <canvas class="ketupat-kanvas kt-kanan2" data-fase="4.7" width="240" height="320" aria-hidden="true"></canvas>
         </div>
 
-        <!-- Layer 7: Footer Identitas (Bootstrap 5.3.3 Card) -->
-        <div class="card hud-card hud-gold pn-footer rounded-4 border-2 shadow">
-          <div class="card-body d-flex flex-column align-items-center justify-content-center text-center p-1">
+        <!-- Layer 7: Footer Identitas (Terkunci Utuh di Dalam Grid & Border) -->
+        <div class="card hud-card hud-gold pn-footer rounded-4 border-2 shadow overflow-hidden">
+          <div class="card-body d-flex flex-column align-items-center justify-content-center text-center">
             <div class="f-nama">R. Adi Pranata Setiawan</div>
             <div class="f-prodi">TEKNIK INFORMATIKA A²³ &bull; SEMESTER 7</div>
             <div class="f-kampus">UNIVERSITAS ISLAM MADURA</div>
@@ -409,7 +196,8 @@
   <div class="titik"><button type="button" class="on" aria-label="Halaman 1"></button><button type="button" aria-label="Halaman 2"></button></div>
 
   <script src="boot.js?v=5"></script>
-  <script src="bumi.js?v=1"></script>
+  <script src="bumi.js?v=2"></script>
+  <script src="ikon3d.js?v=5"></script>
   <script src="hadis-pendek.js?v=1792900439695"></script>
   <script src="ayat.js?v=10"></script>
   <script>window.BASE_FOTO = "https://adipranatasetiawan9.github.io/server-system-initiated-1448H./"; window.ID_FOTO_MULAI = "2026-12-11";</script>
