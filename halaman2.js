@@ -29,9 +29,9 @@
   })();
   h2.innerHTML =
     '<div class="p2-angka" id="p2-angka">--</div>' +
-    '<div class="p2-hari" id="p2-hari">Hari Lagi</div>' +
-    '<h2 class="p2-judul">Menuju Hari Raya<br>Idul Fitri 1448 H.</h2>' +
-    '<div class="p2-hadis" id="p2-hadis"><span id="p2-teks">&gt; memuat hadis...</span></div>' +
+    '<div class="p2-hari" id="p2-hari">Days Left</div>' +
+    '<h2 class="p2-judul">Towards Eid Al-Fitr 1448H.</h2>' +
+    '<div class="p2-hadis" id="p2-hadis"><span id="p2-teks">&gt; loading hadith...</span></div>' +
     '<div class="p2-id">' +
       '<i>Email: adipranatasetiawan9@gmail.com</i><br>' +
       '<b>Student TEKNIK INFORMATIKA A\u00B2\u00B3</b><br>' +
@@ -72,7 +72,7 @@
   function perbarui() {
     var d = sisa();
     $("p2-angka").textContent = d > 0 ? d : 0;
-    $("p2-hari").textContent = d > 0 ? "Hari Lagi" : "Telah Tiba";
+    $("p2-hari").textContent = d === 1 ? "Day Left" : (d > 0 ? "Days Left" : "Has Arrived");
 
     var t = document.getElementById("hteks"), r = document.getElementById("hhref");
     var teks = t ? t.textContent.trim() : "";

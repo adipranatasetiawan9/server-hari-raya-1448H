@@ -59,7 +59,7 @@
       '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>',
       '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>'
     ];
-    var nama = ["Beranda", "Hitung Mundur"];
+    var nama = ["Home", "Countdown"];
     for (var i = 0; i < tombol.length && i < 2; i++) tombol[i].innerHTML = ikon[i] + "<span>" + nama[i] + "</span>";
   }
   function selaras() {
