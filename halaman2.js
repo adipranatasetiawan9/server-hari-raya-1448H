@@ -30,7 +30,7 @@
   h2.innerHTML =
     '<div class="p2-angka" id="p2-angka">--</div>' +
     '<div class="p2-hari" id="p2-hari">Days Left</div>' +
-    '<h2 class="p2-judul">Towards Eid Al-Fitr 1448H.</h2>' +
+    '<h2 class="p2-judul">Towards EID AL-FITR<br>1448H.</h2>' +
     '<div class="p2-hadis" id="p2-hadis"><span id="p2-teks">&gt; loading hadith...</span></div>' +
     '<div class="p2-id">' +
       '<i>Email: adipranatasetiawan9@gmail.com</i><br>' +
