@@ -44,7 +44,7 @@
     if (q >= 1 && q <= window.MASJID.length) return window.MASJID[q - 1];   // uji: ?masjid=5
     var hari = nomor(fmt.format(new Date())), n = kocok.length;
     var mulai = window.ID_FOTO_MULAI ? nomor(window.ID_FOTO_MULAI) : 0;
-    var i = (((hari - mulai) % n) + n) % n;
+    var i = (((hari - mulai + 1) % n) + n) % n;
     var larang = [fotoRamadhan(hari), fotoRamadhan(hari + 1)];   // foto Ramadhan hari ini dan besok
     for (var k = 0; k < n; k++) {
       var calon = kocok[(i + (k ? Math.floor(n / 2) + k - 1 : 0)) % n];

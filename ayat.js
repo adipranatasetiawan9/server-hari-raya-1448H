@@ -159,7 +159,7 @@ var NAMA_KITAB = {
     });
   }
   function pilihHadis(k) {
-    var mulai = nomorHari(k) % DAFTAR_HADIS.length, i = 0;
+    var mulai = (nomorHari(k) + 1) % DAFTAR_HADIS.length, i = 0;
     function coba() {
       if (i >= DAFTAR_HADIS.length) return Promise.reject(new Error("Tidak ada hadis yang lolos"));
       var item = DAFTAR_HADIS[(mulai + i) % DAFTAR_HADIS.length];
@@ -215,7 +215,7 @@ var NAMA_KITAB = {
         window.kabar && window.kabar("ayat", tA ? "cache" : "gagal");
       });
 
-    var kH = "id-hadis:" + k, tH = baca(kH);
+    var kH = "id-hadis-v2:" + k, tH = baca(kH);
     if (tH) tampilHadis(tH);
     pilihHadis(k)
       .then(function (h) { simpan(kH, h); if (kunciTampil === k) tampilHadis(h); window.kabar && window.kabar("hadis", "ok"); })
